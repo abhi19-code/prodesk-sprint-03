@@ -1,0 +1,11 @@
+Create a simple Weather Dashboard web application using HTML, CSS, and JavaScript.
+
+Requirements:
+
+* Use OpenWeatherMap API.
+* Store the API key in a variable.
+* Use the Fetch API with async/await.
+* Load weather data for a default city (London) or the user's current location.
+* Allow users to search weather by city name.
+* Display temperature, weather condition, humidity, and weather icon.
+* Handle invalid city names using try/catch and display a user-friendly error message.
